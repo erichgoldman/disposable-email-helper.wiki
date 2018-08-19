@@ -1,5 +1,3 @@
-# Basic Help
-
 ## Installing
 
 This is a _Chrome_ Browser Extension. To install this extension, please follow the instructions in the [README](https://github.com/erichgoldman/disposable-email-helper).
@@ -41,4 +39,12 @@ Let's go through each option
 **Option ③**: The _Manage Settings_ option will bring up the browser extensions setting pages. On the settings page you can select the disposable email service you would like to use and set the default name.
 
 **Option ④**: The _Clear History_ option will delete all of the random email address in the history list. This is useful if you want to reduce a trail of the random disposable email address you have used. Please note the following (a) You must still manually delete your browser history if you want to remove evidence from within the browser of the mailboxes you have used (b) Clearing your browser history *will not* have any impact on the history in the extension, you must always manually clear both separately. 
+
+## Email History Functionality
+
+[[images/context-menu-showing-history-highlight.png]]
+
+Every time that you use a random email address, it will be added as a history option. The extension will remember the last five (5) used email addresses. Please note, that switching to a new disposable email service will not change the service associated with a history entry. As you can see in the screenshot, the current service is set to use `@dispostable.com`, but each of the history entries (inside the blue rectangle) show the service which was active when the history entry was created.
+
+If you reuse a historical entry, it will be moved to the top of the list so it is easier to find next time. You can also manually clear the history at any time using the _Clear History_ menu option described in the previous section. It is not possible to delete a single entry from the list. Please also note that if you have enabled your browser's history (i.e., `chrome://history`), you can still find the email inboxes you have used previously. If you do not want this record to be preserved, delete your browser history.
 
