@@ -4,11 +4,13 @@ This browser extension has a few options which you can configure. The easiest wa
 
 In either case, you will see a pop up like the following:
 
-[[images/menu-options-01.png]].
+[[images/menu-options-01.png]]
 
 ## Saving Options
 
-You **MUST** manually save after making any changes in order for those changes to be changed. When you have configured the options the way you like, ensure that you click the _Save Changes_ button. You may need to refresh any open tabs for the changes to take effect, but usually refreshing is not necessary. 
+You **MUST** manually save after making any changes in order for those changes to be changed. When you have configured the options the way you like, ensure that you click the _Save Changes_ button. You may need to refresh any open tabs for the changes to take effect, but usually refreshing is not necessary. If the save completed successfully, you will see a message in a green background pop up above the save button for a few seconds.
+
+[[images/changed-default-email-01.png]]
 
 ## Anonymous Email Service
 
