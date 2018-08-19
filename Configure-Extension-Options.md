@@ -6,6 +6,10 @@ In either case, you will see a pop up like the following:
 
 [[images/menu-options-01.png]].
 
+## Saving Options
+
+You **MUST** manually save after making any changes in order for those changes to be changed. When you have configured the options the way you like, ensure that you click the _Save Changes_ button. You may need to refresh any open tabs for the changes to take effect, but usually refreshing is not necessary. 
+
 ## Anonymous Email Service
 
 This drop down menu is used to select which service you want to use for your disposable email needs. It is up to you to determine which service meets your needs, which service you trust, etc. The authors of the extension make no warranties and provide no endorsements for any of the services. If you are a developer, you can also add additional services. You may also find that certain services are blocked on your local network or that frequently switching between services provides some benefit. Some of these providers are well known and may be blocked by the websites on which you are trying to use the extension.
@@ -19,4 +23,5 @@ It is important to remember that many of these services are convenience, not sec
 
 ## Default Email
 
-In the field, you can set the user portion of the email that you would like to use for your default. The default email address is described in more detail in the [basic usage](https://github.com/erichgoldman/disposable-email-helper/wiki/Introduction-and-Basic-Usage#basic-interface) section. The domain name used will always be set the current disposable email address service selected in the drop down above.
+In the field, you can set the user portion of the email that you would like to use for your default. The default email address is described in more detail in the [basic usage](https://github.com/erichgoldman/disposable-email-helper/wiki/Introduction-and-Basic-Usage#basic-interface) section. The domain name used will always be set the current disposable email address service selected in the [drop down above](#anonymous-email-service).
+
